@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h2>Contact Us</h2>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="faculty.html">Faculty</a>
+    <a href="students.html">Students</a>
+    <a href="programs.html">Programmes</a>
+    <a href="projects.html">Projects</a>
+    <a href="research.html">Research</a>
+    <a href="events.html">Events</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <h3>Contact Details</h3>
+    <p>Email: aids@igce.edu.in</p>
+    <p>Phone: 9876543210</p>
+    <p>Address: Indra Ganesan College of Engineering, Main Road, City</p>
+
+    <h3>Send us a Message</h3>
+    <form onsubmit="return submitForm()">
+        Name:<br>
+        <input type="text" id="name" required><br>
+        Email:<br>
+        <input type="email" id="email" required><br>
+        Message:<br>
+        <textarea id="msg" rows="4" required></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>AI Chatbot (FAQ)</h3>
+    <input type="text" id="userInput" placeholder="Ask something about department">
+    <button onclick="chat()">Send</button>
+    <p id="botReply"></p>
+</section>
+
+</body>
+</html>
